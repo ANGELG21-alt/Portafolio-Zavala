@@ -3,13 +3,9 @@ import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/materi
 function NavBar() {
 
     return (
-        <AppBar
-            position='static'
-            elevation={0}
-            sx={{
-                backgroundColor: '#FFFFFF',
-                color: '#1f2440'
-            }}>
+        <AppBar position='static' elevation={0} sx={{backgroundColor: '#261F18',
+                    color: '#F8D6A6',
+                    borderBottom: '2px solid #AA7C49'}}>
             <Container maxWidth='lg'>
                 <Toolbar disableGutters>
 
@@ -22,30 +18,30 @@ function NavBar() {
                             gap: 1
                         }}
                     >
-                        <Typography
-                            variant='h4'
+                        <Box component="img" src="/anubis.png" alt="Anubis"
                             sx={{
-                                fontWeight: 'bold',
-                                color: '#7c4dff'
-                            }}>
-                            N
-                        </Typography>
+                                width: 100,
+                                height: 100,
+                                objectFit: 'contain'
+                            }}
+                        />
 
                         <Typography
                             variant='h6'
                             sx={{
                                 fontWeight: 'bold',
-                                lineHeight: 1
+                                lineHeight: 1,
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif'
                             }}
                         >
-                            DevNova
+                            Portafolio
                             <br />
-                            Solutions
+                            Zavala
                         </Typography>
                     </Box>
 
-                    {/*Navegacion*/}
-
+                    {/* Navegación */}
                     <Box
                         sx={{
                             display: 'flex',
@@ -53,31 +49,88 @@ function NavBar() {
                             gap: 1
                         }}
                     >
-                        <Button sx={{color: '#1f2440'}}>Inicio</Button>
-                        <Button sx={{color: '#1f2440'}}>Servicios</Button>
-                        <Button sx={{color: '#1f2440'}}>Quiénes somos</Button>
-                        <Button sx={{color: '#1f2440'}}>Proyectos</Button>
-                        <Button sx={{color: '#1f2440'}}>Tecnologías</Button>
-                        <Button sx={{color: '#1f2440'}}>Contacto</Button>
-
-                        <Button variant='contained'
-                        sx={{
-                            ml: 2,
-                            backgroundColor:'#7c4dff',
+                        <Button sx={{
+                            color: '#F8D6A6',
                             textTransform: 'none',
-                            borderRadius: 2
+                            borderBottom: '2px solid #AA7C49',
+                            borderRadius: 0,
+                            fontFamily: '"Times New Roman", times, serif'
                         }}>
-                            Solicitar cotización →
+                            Inicio
+                        </Button>
+
+                        <Button sx={{
+                            color: '#F8D6A6',
+                            textTransform: 'none',
+                            fontFamily: '"Times New Roman", times, serif',
+                            '&:hover': {
+                                color: '#CB9F6E',
+                                backgroundColor: 'transparent'
+                            }
+                        }}>
+                            Sobre mi
+                        </Button>
+
+                        <Button sx={{
+                            color: '#F8D6A6',
+                            textTransform: 'none',
+                            fontFamily: '"Times New Roman", times, serif',
+                            '&:hover': {
+                                color: '#CB9F6E',
+                                backgroundColor: 'transparent'
+                            }
+                        }}>
+                            Programacion
+                        </Button>
+
+                        <Button sx={{
+                            color: '#F8D6A6',
+                            textTransform: 'none',
+                            fontFamily: '"Times New Roman", times, serif',
+                            '&:hover': {
+                                color: '#CB9F6E',
+                                backgroundColor: 'transparent'
+                            }
+                        }}>
+                            Tanatopraxia
+                        </Button>
+
+                        <Button sx={{
+                            color: '#F8D6A6',
+                            textTransform: 'none',
+                            fontFamily: '"Times New Roman", times, serif',
+                            '&:hover': {
+                                color: '#CB9F6E',
+                                backgroundColor: 'transparent'
+                            }
+                        }}>
+                            Arte y dibujo
+                        </Button>
+
+                        
+
+                        <Button
+                            variant='contained'
+                            sx={{
+                                ml: 2,
+                                backgroundColor: '#AA7C49',
+                                color: '#1E1610',
+                                textTransform: 'none',
+                                borderRadius: 2,
+                                fontWeight: 'bold',
+                                border: '1px solid #CB9F6E',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&:hover': {
+                                    backgroundColor: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Solicitar contacto
                         </Button>
                     </Box>
 
-
-
-
                 </Toolbar>
             </Container>
-
-
         </AppBar>
     )
 
