@@ -1,7 +1,11 @@
+import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
-import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material'
+import { AppBar, Box, Button, Container, IconButton, Menu, MenuItem, Toolbar, Typography } from '@mui/material'
+import MenuIcon from '@mui/icons-material/Menu'
 
 function NavBar() {
+
+    const [menu, setMenu] = useState(null)
 
     return (
         <AppBar position='static' elevation={0} sx={{backgroundColor: '#261F18',
@@ -23,8 +27,8 @@ function NavBar() {
                     >
                         <Box component="img" src="/anubis.png" alt="Anubis"
                             sx={{
-                                width: 100,
-                                height: 100,
+                                width: { xs: 60, md: 100 },
+                                height: { xs: 60, md: 100 },
                                 objectFit: 'contain'
                             }}
                         />
@@ -46,7 +50,7 @@ function NavBar() {
 
                     <Box
                         sx={{
-                            display: 'flex',
+                            display: { xs: 'none', md: 'flex' },
                             alignItems: 'center',
                             gap: 1
                         }}
@@ -157,6 +161,106 @@ function NavBar() {
                             Solicitar contacto
                         </Button>
                     </Box>
+
+                    <IconButton
+                        onClick={(e) => setMenu(e.currentTarget)}
+                        sx={{
+                            display: { xs: 'flex', md: 'none' },
+                            color: '#F8D6A6'
+                        }}
+                    >
+                        <MenuIcon />
+                    </IconButton>
+
+                    <Menu
+                        anchorEl={menu}
+                        open={Boolean(menu)}
+                        onClose={() => setMenu(null)}
+                        slotProps={{
+                            paper: {
+                                sx: {
+                                    backgroundColor: '#261F18',
+                                    border: '1px solid #AA7C49'
+                                }
+                            }
+                        }}
+                    >
+                        <MenuItem
+                            component={NavLink}
+                            to="/"
+                            end
+                            onClick={() => setMenu(null)}
+                            sx={{
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&.active': {
+                                    color: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Inicio
+                        </MenuItem>
+
+                        <MenuItem
+                            component={NavLink}
+                            to="/programacion"
+                            onClick={() => setMenu(null)}
+                            sx={{
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&.active': {
+                                    color: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Programación
+                        </MenuItem>
+
+                        <MenuItem
+                            component={NavLink}
+                            to="/tanatopraxia"
+                            onClick={() => setMenu(null)}
+                            sx={{
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&.active': {
+                                    color: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Tanatopraxia
+                        </MenuItem>
+
+                        <MenuItem
+                            component={NavLink}
+                            to="/artistica"
+                            onClick={() => setMenu(null)}
+                            sx={{
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&.active': {
+                                    color: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Arte y dibujo
+                        </MenuItem>
+
+                        <MenuItem
+                            component={NavLink}
+                            to="/Contacto"
+                            onClick={() => setMenu(null)}
+                            sx={{
+                                color: '#F8D6A6',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&.active': {
+                                    color: '#CB9F6E'
+                                }
+                            }}
+                        >
+                            Solicitar contacto
+                        </MenuItem>
+                    </Menu>
 
                 </Toolbar>
             </Container>

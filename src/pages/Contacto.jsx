@@ -19,7 +19,7 @@ function Contacto() {
 
             <Box sx={{
                 backgroundColor: '#F1C791',
-                py: 8
+                py: { xs: 5, md: 8 }
             }}>
                 <Container maxWidth="md">
 
@@ -41,6 +41,7 @@ function Contacto() {
                         <Typography
                             variant="h3"
                             sx={{
+                                fontSize: { xs: '2rem', md: '3rem' },
                                 fontFamily: 'serif',
                                 fontWeight: 'bold',
                                 color: '#1E1610',
@@ -85,7 +86,7 @@ function Contacto() {
                                 borderRadius: 3,
                                 textAlign: 'center',
                                 boxSizing: 'border-box',
-                                p: 4
+                                p: { xs: 3, md: 4 }
                             }}
                         >
                             <Box sx={{
@@ -135,7 +136,7 @@ function Contacto() {
                                 borderRadius: 3,
                                 textAlign: 'center',
                                 boxSizing: 'border-box',
-                                p: 4
+                                p: { xs: 3, md: 4 }
                             }}
                         >
                             <Box sx={{

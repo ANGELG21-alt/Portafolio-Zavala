@@ -1,4 +1,3 @@
-
 import Footer from '../components/Footer.jsx'
 import {
     Box,
@@ -30,8 +29,8 @@ function Home() {
                 backgroundSize: 'cover',
                 backgroundPosition: 'center bottom',
                 backgroundRepeat: 'no-repeat',
-                pt: 8,
-                pb: 12
+                pt: { xs: 5, md: 8 },
+                pb: { xs: 8, md: 12 }
             }}>
                 <Container maxWidth="lg">
 
@@ -51,6 +50,7 @@ function Home() {
                             <Typography
                                 variant="h2"
                                 sx={{
+                                    fontSize: { xs: '2.4rem', sm: '3rem', md: '3.75rem' },
                                     fontFamily: '"Times New Roman", times, serif',
                                     fontWeight: 'bold',
                                     color: '#1E1610'
@@ -166,6 +166,7 @@ function Home() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     color: '#261F18',
                                     fontWeight: 'bold'
@@ -239,7 +240,7 @@ function Home() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -253,6 +254,7 @@ function Home() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#F8D6A6',
@@ -351,7 +353,7 @@ function Home() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -365,6 +367,7 @@ function Home() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#261F18',
@@ -464,7 +467,7 @@ function Home() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -478,6 +481,7 @@ function Home() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#F8D6A6',

@@ -21,7 +21,7 @@ function Programacion() {
 
             <Box sx={{
                 backgroundColor: '#F1C791',
-                py: 8
+                py: { xs: 5, md: 8 }
             }}>
                 <Container maxWidth="lg">
 
@@ -66,6 +66,7 @@ function Programacion() {
                             <Typography
                                 variant="h2"
                                 sx={{
+                                    fontSize: { xs: '2.4rem', sm: '3rem', md: '3.75rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#1E1610',
@@ -111,8 +112,8 @@ function Programacion() {
                         }}>
 
                             <Box sx={{
-                                width: 260,
-                                height: 260,
+                                width: { xs: 200, md: 260 },
+                                height: { xs: 200, md: 260 },
                                 borderRadius: '50%',
                                 backgroundColor: '#261F18',
                                 border: '2px solid #AA7C49',
@@ -123,7 +124,7 @@ function Programacion() {
                             }}>
 
                                 <Typography sx={{
-                                    fontSize: 90,
+                                    fontSize: { xs: 70, md: 90 },
                                     lineHeight: 1,
                                     color: '#CB9F6E',
                                     fontFamily: 'serif'
@@ -173,6 +174,7 @@ function Programacion() {
                         <Typography
                             variant="h4"
                             sx={{
+                                fontSize: { xs: '1.6rem', md: '2.125rem' },
                                 fontFamily: 'serif',
                                 fontWeight: 'bold',
                                 color: '#261F18'
@@ -240,7 +242,7 @@ function Programacion() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -251,6 +253,7 @@ function Programacion() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#F8D6A6',
@@ -469,7 +472,7 @@ function Programacion() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -480,6 +483,7 @@ function Programacion() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#261F18',

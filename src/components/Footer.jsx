@@ -10,10 +10,10 @@ function Footer () {
             sx={{
                 backgroundColor: '#F1C791',
                 backgroundImage: 'url(/fondo-principios.png)',
-                backgroundSize: 'cover',
+                backgroundSize: { xs: 'auto 380px', md: 'cover' },
                 backgroundPosition: 'center top',
                 backgroundRepeat: 'no-repeat',
-                pt: 12,
+                pt: { xs: 10, md: 12 },
                 pb: 6,
                 px: 2,
                 color: '#1E1610'
@@ -36,6 +36,7 @@ function Footer () {
                     <Typography
                         variant="h4"
                         sx={{
+                            fontSize: { xs: '1.6rem', md: '2.125rem' },
                             fontFamily: 'serif',
                             fontWeight: 'bold',
                             color: '#261F18'
@@ -64,6 +65,7 @@ function Footer () {
                         flexDirection: 'column',
                         alignItems: 'center',
                         textAlign: 'center',
+                        boxSizing: 'border-box',
                         borderRight: {xs: 'none', md: '1px solid #AA7C49'},
                         p: 2
                     }}>
@@ -91,6 +93,7 @@ function Footer () {
                         flexDirection: 'column',
                         alignItems: 'center',
                         textAlign: 'center',
+                        boxSizing: 'border-box',
                         borderRight: {xs: 'none', md: '1px solid #AA7C49'},
                         p: 2
                     }}>
@@ -118,6 +121,7 @@ function Footer () {
                         flexDirection: 'column',
                         alignItems: 'center',
                         textAlign: 'center',
+                        boxSizing: 'border-box',
                         borderRight: {xs: 'none', md: '1px solid #AA7C49'},
                         p: 2
                     }}>
@@ -145,6 +149,7 @@ function Footer () {
                         flexDirection: 'column',
                         alignItems: 'center',
                         textAlign: 'center',
+                        boxSizing: 'border-box',
                         p: 2
                     }}>
                         <TrendingUpIcon

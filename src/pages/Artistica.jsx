@@ -22,7 +22,7 @@ function Artistica() {
 
             <Box sx={{
                 backgroundColor: '#F1C791',
-                py: 8
+                py: { xs: 5, md: 8 }
             }}>
                 <Container maxWidth="lg">
 
@@ -68,6 +68,7 @@ function Artistica() {
                             <Typography
                                 variant="h2"
                                 sx={{
+                                    fontSize: { xs: '2.4rem', sm: '3rem', md: '3.75rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#1E1610',
@@ -113,8 +114,8 @@ function Artistica() {
                         }}>
 
                             <Box sx={{
-                                width: 260,
-                                height: 260,
+                                width: { xs: 200, md: 260 },
+                                height: { xs: 200, md: 260 },
                                 borderRadius: '50%',
                                 backgroundColor: '#261F18',
                                 border: '2px solid #AA7C49',
@@ -125,7 +126,7 @@ function Artistica() {
                             }}>
 
                                 <Typography sx={{
-                                    fontSize: 90,
+                                    fontSize: { xs: 70, md: 90 },
                                     lineHeight: 1,
                                     color: '#CB9F6E',
                                     fontFamily: 'serif'
@@ -177,6 +178,7 @@ function Artistica() {
                         <Typography
                             variant="h4"
                             sx={{
+                                fontSize: { xs: '1.6rem', md: '2.125rem' },
                                 fontFamily: 'serif',
                                 fontWeight: 'bold',
                                 color: '#261F18'
@@ -242,7 +244,7 @@ function Artistica() {
 
                         <CardContent sx={{
                             flex: 1,
-                            p: 4,
+                            p: { xs: 2.5, md: 4 },
                             display: 'flex',
                             flexDirection: 'column',
                             justifyContent: 'center'
@@ -253,6 +255,7 @@ function Artistica() {
                             <Typography
                                 variant="h4"
                                 sx={{
+                                    fontSize: { xs: '1.6rem', md: '2.125rem' },
                                     fontFamily: 'serif',
                                     fontWeight: 'bold',
                                     color: '#F8D6A6',
