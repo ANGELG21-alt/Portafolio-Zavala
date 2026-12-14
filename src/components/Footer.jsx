@@ -20,7 +20,6 @@ function Footer () {
             }}>
             <Container maxWidth="lg">
 
-                {/* Titulo */}
                 <Box sx={{
                     display: 'flex',
                     alignItems: 'center',
@@ -52,7 +51,6 @@ function Footer () {
                     }}/>
                 </Box>
 
-                {/* Principios */}
                 <Box sx={{
                     display: 'flex',
                     justifyContent: 'center',
@@ -60,7 +58,6 @@ function Footer () {
                     gap: 2
                 }}>
 
-                    {/* Precision */}
                     <Box sx={{
                         width: {xs: '45%', md: '23%'},
                         display: 'flex',
@@ -88,7 +85,6 @@ function Footer () {
                         </Typography>
                     </Box>
 
-                    {/* Responsabilidad */}
                     <Box sx={{
                         width: {xs: '45%', md: '23%'},
                         display: 'flex',
@@ -116,7 +112,6 @@ function Footer () {
                         </Typography>
                     </Box>
 
-                    {/* Creatividad */}
                     <Box sx={{
                         width: {xs: '45%', md: '23%'},
                         display: 'flex',
@@ -144,7 +139,6 @@ function Footer () {
                         </Typography>
                     </Box>
 
-                    {/* Constancia */}
                     <Box sx={{
                         width: {xs: '45%', md: '23%'},
                         display: 'flex',
@@ -173,7 +167,6 @@ function Footer () {
 
                 </Box>
 
-                {/* Frase final */}
                 <Box sx={{
                     display: 'flex',
                     justifyContent: 'center',

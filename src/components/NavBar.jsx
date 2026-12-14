@@ -10,7 +10,6 @@ function NavBar() {
             <Container maxWidth='lg'>
                 <Toolbar disableGutters>
 
-                    {/* Logo */}
                     <Box
                         component={NavLink}
                         to="/"
@@ -45,7 +44,6 @@ function NavBar() {
                         </Typography>
                     </Box>
 
-                    {/* Navegación */}
                     <Box
                         sx={{
                             display: 'flex',
