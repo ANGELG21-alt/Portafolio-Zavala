@@ -3,6 +3,8 @@ import { NavLink } from 'react-router-dom'
 import { AppBar, Box, Button, Container, IconButton, Menu, MenuItem, Toolbar, Typography } from '@mui/material'
 import MenuIcon from '@mui/icons-material/Menu'
 
+import anubis from '../assets/anubis.png'
+
 function NavBar() {
 
     const [menu, setMenu] = useState(null)
@@ -25,7 +27,7 @@ function NavBar() {
                             textDecoration: 'none'
                         }}
                     >
-                        <Box component="img" src="/anubis.png" alt="Anubis"
+                        <Box component="img" src={anubis} alt="Anubis"
                             sx={{
                                 width: { xs: 60, md: 100 },
                                 height: { xs: 60, md: 100 },

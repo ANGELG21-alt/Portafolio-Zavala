@@ -3,13 +3,15 @@ import HandshakeIcon from '@mui/icons-material/Handshake'
 import LightbulbOutlinedIcon from '@mui/icons-material/LightbulbOutlined'
 import TrendingUpIcon from '@mui/icons-material/TrendingUp'
 import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material'
+import cinco from '../assets/5.png'
+
 function Footer () {
     return (
         <Box
             component="section"
             sx={{
                 backgroundColor: '#F1C791',
-                backgroundImage: 'url(/fondo-principios.png)',
+                backgroundImage: `url(${cinco})`,
                 backgroundSize: { xs: 'auto 380px', md: 'cover' },
                 backgroundPosition: 'center top',
                 backgroundRepeat: 'no-repeat',

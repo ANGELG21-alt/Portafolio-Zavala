@@ -11,6 +11,9 @@ import {
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import Footer from '../components/Footer';
 
+import tres from '../assets/3.png'
+import diez from '../assets/10.png'
+
 function Programacion() {
     return (
         <>
@@ -218,7 +221,7 @@ function Programacion() {
 
                             <CardMedia
                                 component="img"
-                                image="/Ferreteria.png"
+                                image={tres}
                                 alt="Sistema de Ferretería"
                                 sx={{
                                     width: 'calc(100% - 32px)',
@@ -448,7 +451,7 @@ function Programacion() {
 
                             <CardMedia
                                 component="img"
-                                image="/Portafolio.png"
+                                image={diez}
                                 alt="Portafolio Interactivo"
                                 sx={{
                                     width: 'calc(100% - 32px)',

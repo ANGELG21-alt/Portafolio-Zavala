@@ -16,6 +16,9 @@ import MenuBookIcon from '@mui/icons-material/MenuBook';
 import VolunteerActivismIcon from '@mui/icons-material/VolunteerActivism';
 import Footer from '../components/Footer';
 
+import seis from '../assets/6.png'
+import ocho from '../assets/8.png'
+
 function Tanatopraxia() {
     return (
         <>
@@ -228,7 +231,7 @@ function Tanatopraxia() {
 
                             <CardMedia
                                 component="img"
-                                image="/Inyección de embalsamamiento con lirios.png"
+                                image={seis}
                                 alt="Técnicas de Inyección"
                                 sx={{
                                     width: '100%',
@@ -457,7 +460,7 @@ function Tanatopraxia() {
 
                             <CardMedia
                                 component="img"
-                                image="/Restauración Facial con Modelado de Cera.png"
+                                image={ocho}
                                 alt="Técnicas de Reconstrucción"
                                 sx={{
                                     width: '100%',

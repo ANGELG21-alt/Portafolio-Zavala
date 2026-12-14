@@ -12,6 +12,8 @@ import {
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import Footer from '../components/Footer';
 
+import nueve from '../assets/9.png'
+
 function Artistica() {
     return (
         <>
@@ -223,7 +225,7 @@ function Artistica() {
 
                             <CardMedia
                                 component="img"
-                                image="/Retrato de chica hongo con sombrero moteado.png"
+                                image={nueve}
                                 alt="Diseño de Personajes"
                                 sx={{
                                     width: '100%',

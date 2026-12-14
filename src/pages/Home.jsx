@@ -15,6 +15,12 @@ import PaletteIcon from '@mui/icons-material/Palette';
 
 
 
+import cuatro from '../assets/4.png'
+import anubis from '../assets/anubis.png'
+import dos from '../assets/2.png'
+import siete from '../assets/7.png'
+import uno from '../assets/1.png'
+
 function Home() {
     return (
         <>
@@ -25,7 +31,7 @@ function Home() {
 
             <Box sx={{
                 backgroundColor: '#F1C791',
-                backgroundImage: 'url(/fondo-presentacion.png)',
+                backgroundImage: `url(${cuatro})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center bottom',
                 backgroundRepeat: 'no-repeat',
@@ -98,7 +104,7 @@ function Home() {
 
                             <Box
                                 component="img"
-                                src="/public/anubis.png"
+                                src={anubis}
                                 alt="Anubis"
                                 sx={{
                                     width: '100%',
@@ -220,7 +226,7 @@ function Home() {
 
                         <CardMedia
                             component="img"
-                            image="/Espacio de programación cálido y creativo.png"
+                            image={dos}
                             alt="Programación"
                             sx={{
                                     width: {
@@ -333,7 +339,7 @@ function Home() {
 
                         <CardMedia
                             component="img"
-                            image="/Naturaleza muerta de embalsamamiento.png"
+                            image={siete}
                             alt="Tanatopraxia"
                             sx={{
                                 width: {
@@ -447,7 +453,7 @@ function Home() {
 
                         <CardMedia
                             component="img"
-                            image="/Chica hongo en boceto cálido.png"
+                            image={uno}
                             alt="Arte y diseño"
                             sx={{
                                 width: {
@@ -508,24 +514,7 @@ function Home() {
                                 estilizados y visualmente atractivos.
                             </Typography>
 
-                            <Button
-                                href="/artistica"
-                                variant="outlined"
-                                sx={{
-                                    mt: 2,
-                                    alignSelf: 'flex-start',
-                                    color: '#CB9F6E',
-                                    borderColor: '#AA7C49',
-                                    borderRadius: 3,
-                                    textTransform: 'none',
-                                    '&:hover': {
-                                        backgroundColor: '#AA7C49',
-                                        color: '#1E1610'
-                                    }
-                                }}
-                            >
-                                Saber más →
-                            </Button>
+                            
 
                         </CardContent>
 
