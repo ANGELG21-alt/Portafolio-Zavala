@@ -9,7 +9,12 @@ function Footer () {
             component="section"
             sx={{
                 backgroundColor: '#F1C791',
-                py: 5,
+                backgroundImage: 'url(/fondo-principios.png)',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center top',
+                backgroundRepeat: 'no-repeat',
+                pt: 12,
+                pb: 6,
                 px: 2,
                 color: '#1E1610'
             }}>

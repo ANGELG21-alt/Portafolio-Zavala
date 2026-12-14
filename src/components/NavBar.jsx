@@ -1,3 +1,4 @@
+import { NavLink } from 'react-router-dom'
 import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material'
 
 function NavBar() {
@@ -11,11 +12,14 @@ function NavBar() {
 
                     {/* Logo */}
                     <Box
+                        component={NavLink}
+                        to="/"
                         sx={{
                             display: 'flex',
                             alignItems: 'center',
                             flexGrow: 1,
-                            gap: 1
+                            gap: 1,
+                            textDecoration: 'none'
                         }}
                     >
                         <Box component="img" src="/anubis.png" alt="Anubis"
@@ -49,67 +53,94 @@ function NavBar() {
                             gap: 1
                         }}
                     >
-                        <Button sx={{
-                            color: '#F8D6A6',
-                            textTransform: 'none',
-                            borderBottom: '2px solid #AA7C49',
-                            borderRadius: 0,
-                            fontFamily: '"Times New Roman", times, serif'
-                        }}>
+                        <Button
+                            component={NavLink}
+                            to="/"
+                            end
+                            sx={{
+                                color: '#F8D6A6',
+                                textTransform: 'none',
+                                borderRadius: 0,
+                                borderBottom: '2px solid transparent',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&:hover': {
+                                    color: '#CB9F6E',
+                                    backgroundColor: 'transparent'
+                                },
+                                '&.active': {
+                                    borderBottom: '2px solid #AA7C49'
+                                }
+                            }}
+                        >
                             Inicio
                         </Button>
 
-                        <Button sx={{
-                            color: '#F8D6A6',
-                            textTransform: 'none',
-                            fontFamily: '"Times New Roman", times, serif',
-                            '&:hover': {
-                                color: '#CB9F6E',
-                                backgroundColor: 'transparent'
-                            }
-                        }}>
-                            Sobre mi
+                        <Button
+                            component={NavLink}
+                            to="/programacion"
+                            sx={{
+                                color: '#F8D6A6',
+                                textTransform: 'none',
+                                borderRadius: 0,
+                                borderBottom: '2px solid transparent',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&:hover': {
+                                    color: '#CB9F6E',
+                                    backgroundColor: 'transparent'
+                                },
+                                '&.active': {
+                                    borderBottom: '2px solid #AA7C49'
+                                }
+                            }}
+                        >
+                            Programación
                         </Button>
 
-                        <Button sx={{
-                            color: '#F8D6A6',
-                            textTransform: 'none',
-                            fontFamily: '"Times New Roman", times, serif',
-                            '&:hover': {
-                                color: '#CB9F6E',
-                                backgroundColor: 'transparent'
-                            }
-                        }}>
-                            Programacion
-                        </Button>
-
-                        <Button sx={{
-                            color: '#F8D6A6',
-                            textTransform: 'none',
-                            fontFamily: '"Times New Roman", times, serif',
-                            '&:hover': {
-                                color: '#CB9F6E',
-                                backgroundColor: 'transparent'
-                            }
-                        }}>
+                        <Button
+                            component={NavLink}
+                            to="/tanatopraxia"
+                            sx={{
+                                color: '#F8D6A6',
+                                textTransform: 'none',
+                                borderRadius: 0,
+                                borderBottom: '2px solid transparent',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&:hover': {
+                                    color: '#CB9F6E',
+                                    backgroundColor: 'transparent'
+                                },
+                                '&.active': {
+                                    borderBottom: '2px solid #AA7C49'
+                                }
+                            }}
+                        >
                             Tanatopraxia
                         </Button>
 
-                        <Button sx={{
-                            color: '#F8D6A6',
-                            textTransform: 'none',
-                            fontFamily: '"Times New Roman", times, serif',
-                            '&:hover': {
-                                color: '#CB9F6E',
-                                backgroundColor: 'transparent'
-                            }
-                        }}>
+                        <Button
+                            component={NavLink}
+                            to="/artistica"
+                            sx={{
+                                color: '#F8D6A6',
+                                textTransform: 'none',
+                                borderRadius: 0,
+                                borderBottom: '2px solid transparent',
+                                fontFamily: '"Times New Roman", times, serif',
+                                '&:hover': {
+                                    color: '#CB9F6E',
+                                    backgroundColor: 'transparent'
+                                },
+                                '&.active': {
+                                    borderBottom: '2px solid #AA7C49'
+                                }
+                            }}
+                        >
                             Arte y dibujo
                         </Button>
 
-                        
-
                         <Button
+                            component={NavLink}
+                            to="/Contacto"
                             variant='contained'
                             sx={{
                                 ml: 2,
