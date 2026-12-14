@@ -287,24 +287,7 @@ function Home() {
                                 funcionales, eficientes y escalables.
                             </Typography>
 
-                            <Button
-                                href="/programacion"
-                                variant="outlined"
-                                sx={{
-                                    mt: 2,
-                                    alignSelf: 'flex-start',
-                                    color: '#CB9F6E',
-                                    borderColor: '#AA7C49',
-                                    borderRadius: 3,
-                                    textTransform: 'none',
-                                    '&:hover': {
-                                        backgroundColor: '#AA7C49',
-                                        color: '#1E1610'
-                                    }
-                                }}
-                            >
-                                Saber más →
-                            </Button>
+                            
 
                         </CardContent>
 
@@ -401,24 +384,7 @@ function Home() {
                                 de embalsamamiento.
                             </Typography>
 
-                            <Button
-                                href="/tanatopraxia"
-                                variant="outlined"
-                                sx={{
-                                    mt: 2,
-                                    alignSelf: 'flex-start',
-                                    color: '#805522',
-                                    borderColor: '#AA7C49',
-                                    borderRadius: 3,
-                                    textTransform: 'none',
-                                    '&:hover': {
-                                        backgroundColor: '#AA7C49',
-                                        color: '#1E1610'
-                                    }
-                                }}
-                            >
-                                Saber más →
-                            </Button>
+                            
 
                         </CardContent>
 
